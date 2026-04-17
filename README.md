@@ -1,6 +1,6 @@
 ## Hi there 👋
 Meu nome é Ijanaru Javaé, estudante de informática.
-Sou boa em várias coisas, tipo nos esportes e bom na cozinha.
+Sou boa em várias coisas tipo em esportes e boa na cozinha.
 <!--
 **ijanarujavae-gif/ijanarujavae-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
